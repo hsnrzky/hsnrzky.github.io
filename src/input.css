@@ -3,6 +3,7 @@
 /* Pastikan Tailwind v4 memindai file HTML dan JS kamu */
 @source "index.html";
 @source "script.js";
+@source "../sertifikat/index.html";
 
 /* ============================================================
    1. DEFINISI VARIABEL TEMA (LIGHT & DARK)
@@ -137,7 +138,7 @@ body {
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, box-shadow 0.25s ease;
 }
 .bento-card:hover {
-  transform: translateY(-3px);
+  transform: translateY(-3px) scale(1.01);
   border-color: color-mix(in srgb, var(--accent) 70%, transparent);
   box-shadow: 0 16px 40px -15px color-mix(in srgb, var(--accent) 18%, transparent);
 }
