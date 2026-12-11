@@ -21,8 +21,18 @@ const themeBtn = document.getElementById('themeBtn');
 if (themeBtn) {
   themeBtn.addEventListener('click', () => {
     const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-    applyTheme(next);
-    try { localStorage.setItem('hrs_theme', next); } catch (e) {}
+    const updateTheme = () => {
+      applyTheme(next);
+      try { localStorage.setItem('hrs_theme', next); } catch (e) {}
+    };
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (typeof document.startViewTransition !== 'function' || reduceMotion) {
+      updateTheme();
+      return;
+    }
+
+    document.startViewTransition(updateTheme);
   });
 }
 

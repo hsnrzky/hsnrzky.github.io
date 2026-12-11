@@ -3,20 +3,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self'; upgrade-insecure-requests">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta id="themeColor" name="theme-color" content="#0B0C0E">
-  <meta name="description" content="Portfolio Hasan Rizki Sulaiman — mahasiswa Sistem Informasi yang berfokus pada backend development, PHP Laravel, API, Golang, dan pengolahan data dengan Python.">
-  <title>Hasan Rizki Sulaiman — Backend & Systems Portfolio</title>
+  <meta name="description" content="Portfolio Hasan Rizki Sulaiman, mahasiswa Sistem Informasi yang berfokus pada backend dan sistem: PHP Laravel, REST API dengan Go, database relasional, dan pengolahan data dengan Python.">
+  <link rel="canonical" href="https://hsnrzky.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="id_ID">
+  <meta property="og:site_name" content="Hasan Rizki Sulaiman">
+  <meta property="og:title" content="Hasan Rizki Sulaiman | Backend & Systems Portfolio">
+  <meta property="og:description" content="Portfolio proyek backend, REST API, database relasional, dan pengolahan data oleh Hasan Rizki Sulaiman.">
+  <meta property="og:url" content="https://hsnrzky.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Hasan Rizki Sulaiman | Backend & Systems Portfolio">
+  <meta name="twitter:description" content="Portfolio proyek backend, REST API, database relasional, dan pengolahan data oleh Hasan Rizki Sulaiman.">
+  <title>Hasan Rizki Sulaiman | Backend &amp; Systems Portfolio</title>
 
   <!-- Pre-paint Theme Resolver (mencegah FOUC / Flash of Unstyled Content) -->
-  <script>
-    (function () {
-      var stored = null;
-      try { stored = localStorage.getItem('hrs_theme'); } catch (e) {}
-      var sysDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-      var theme = (stored === 'light' || stored === 'dark') ? stored : (sysDark ? 'dark' : 'light');
-      document.documentElement.setAttribute('data-theme', theme);
-    })();
-  </script>
+  <script src="./theme.js"></script>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
