@@ -82,6 +82,44 @@ body {
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  html[data-theme-origin-x="50"] { --theme-transition-x: 50%; }
+  html[data-theme-origin-x="52"] { --theme-transition-x: 52%; }
+  html[data-theme-origin-x="54"] { --theme-transition-x: 54%; }
+  html[data-theme-origin-x="56"] { --theme-transition-x: 56%; }
+  html[data-theme-origin-x="58"] { --theme-transition-x: 58%; }
+  html[data-theme-origin-x="60"] { --theme-transition-x: 60%; }
+  html[data-theme-origin-x="62"] { --theme-transition-x: 62%; }
+  html[data-theme-origin-x="64"] { --theme-transition-x: 64%; }
+  html[data-theme-origin-x="66"] { --theme-transition-x: 66%; }
+  html[data-theme-origin-x="68"] { --theme-transition-x: 68%; }
+  html[data-theme-origin-x="70"] { --theme-transition-x: 70%; }
+  html[data-theme-origin-x="72"] { --theme-transition-x: 72%; }
+  html[data-theme-origin-x="74"] { --theme-transition-x: 74%; }
+  html[data-theme-origin-x="76"] { --theme-transition-x: 76%; }
+  html[data-theme-origin-x="78"] { --theme-transition-x: 78%; }
+  html[data-theme-origin-x="80"] { --theme-transition-x: 80%; }
+  html[data-theme-origin-x="82"] { --theme-transition-x: 82%; }
+  html[data-theme-origin-x="84"] { --theme-transition-x: 84%; }
+  html[data-theme-origin-x="86"] { --theme-transition-x: 86%; }
+  html[data-theme-origin-x="88"] { --theme-transition-x: 88%; }
+  html[data-theme-origin-x="90"] { --theme-transition-x: 90%; }
+  html[data-theme-origin-x="92"] { --theme-transition-x: 92%; }
+  html[data-theme-origin-x="94"] { --theme-transition-x: 94%; }
+  html[data-theme-origin-x="96"] { --theme-transition-x: 96%; }
+  html[data-theme-origin-x="98"] { --theme-transition-x: 98%; }
+  html[data-theme-origin-x="100"] { --theme-transition-x: 100%; }
+  html[data-theme-origin-y="0"] { --theme-transition-y: 0%; }
+  html[data-theme-origin-y="2"] { --theme-transition-y: 2%; }
+  html[data-theme-origin-y="4"] { --theme-transition-y: 4%; }
+  html[data-theme-origin-y="6"] { --theme-transition-y: 6%; }
+  html[data-theme-origin-y="8"] { --theme-transition-y: 8%; }
+  html[data-theme-origin-y="10"] { --theme-transition-y: 10%; }
+  html[data-theme-origin-y="12"] { --theme-transition-y: 12%; }
+  html[data-theme-origin-y="14"] { --theme-transition-y: 14%; }
+  html[data-theme-origin-y="16"] { --theme-transition-y: 16%; }
+  html[data-theme-origin-y="18"] { --theme-transition-y: 18%; }
+  html[data-theme-origin-y="20"] { --theme-transition-y: 20%; }
+
   ::view-transition-old(root),
   ::view-transition-new(root) {
     animation: none;
@@ -93,8 +131,12 @@ body {
   }
 
   @keyframes theme-circle-reveal {
-    from { clip-path: circle(0 at 50% 50%); }
-    to { clip-path: circle(150vmax at 50% 50%); }
+    from {
+      clip-path: circle(0 at var(--theme-transition-x, 50%) var(--theme-transition-y, 50%));
+    }
+    to {
+      clip-path: circle(150vmax at var(--theme-transition-x, 50%) var(--theme-transition-y, 50%));
+    }
   }
 }
 

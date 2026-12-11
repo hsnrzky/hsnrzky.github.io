@@ -32,6 +32,11 @@ if (themeBtn) {
       return;
     }
 
+    const buttonBounds = themeBtn.getBoundingClientRect();
+    const originX = (buttonBounds.left + buttonBounds.width / 2) / window.innerWidth;
+    const originY = (buttonBounds.top + buttonBounds.height / 2) / window.innerHeight;
+    root.dataset.themeOriginX = String(Math.min(100, Math.max(50, Math.round(originX * 50) * 2)));
+    root.dataset.themeOriginY = String(Math.min(20, Math.max(0, Math.round(originY * 50) * 2)));
     document.startViewTransition(updateTheme);
   });
 }
